@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas Deliciosas</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: rgb(252, 249, 249);
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .banner {
+      background: url("https://i.pinimg.com/736x/27/d5/d1/27d5d115fd4ac54d7bc52b894da38c16.jpg") no-repeat center/cover;
+      color: rgb(10, 0, 0);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .banner h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .banner p {
+      font-size: 1.2rem;
+    }
+
+    .search-bar {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .search-bar input {
+      padding: 10px;
+      width: 60%;
+      max-width: 400px;
+      border: 2px solid #ff6f61;
+      border-radius: 5px;
+    }
+
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      padding: 10px;
+      background: #ff6f61;
+      color: white;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      padding: 10px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Receitas Deliciosas 🍲</h1>
+     <h1>Do Sabor Da Casa </h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Receitas</a>
+      <a href="#">Sobre</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>Bem-vindo ao paraíso das receitas!</h2>
+    <p>Descubra pratos incríveis para todas as ocasiões</p>
+  </section>
+
+  <section class="search-bar">
+    <input type="text" id="searchInput" placeholder="🔍 Pesquisar receitas...">
+  </section>
+
+  <section class="recipes" id="recipeList">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/35/56/39/355639926805b0dd71e176cd97418643.jpg" alt="Lasanha">
+      <h3>Lasanha Caseira</h3>
+      <p>Uma deliciosa lasanha de carne moída com molho branco e queijo derretido.</p>
+
+  <h3>Ingredientes:</h3>
+  <ul>
+    <li>500g de carne moída</li>
+    <li>1 cebola picada</li>
+    <li>2 dentes de alho picados</li>
+    <li>2 colheres de molho de tomate</li>
+    <li>500g de massa para lasanha</li>
+    <li>300g de queijo mussarela</li>
+    <li>200g de presunto</li>
+    <li>Sal e temperos a gosto</li>
+  </ul>
+  
+  <h3>Modo de Preparo:</h3>
+  <ol>
+    <li>Refogue a cebola e o alho, depois adicione a carne moída e cozinhe até dourar.</li>
+    <li>Acrescente o molho de tomate e deixe cozinhar por 10 minutos.</li>
+    <li>Em um refratário, faça camadas alternando molho, massa, presunto e queijo.</li>
+    <li>Repita até finalizar com queijo por cima.</li>
+    <li>Leve ao forno preaquecido a 200°C por 30 minutos.</li>
+  </ol>
+  
+  <p style="margin-top: 10px; font-weight: bold; color: #2e8b57;">
+    🍽️ Sirva quente e aproveite sua lasanha caseira!
+  </p>
+</div>
+
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Salada">
+      <h3>Salada Tropical</h3>
+      <p>Refrescante combinação de frutas, verduras e um toque de molho cítrico.</p>
+
+  
+  <h3>Ingredientes:</h3>
+  <ul>
+    <li>1 pé de alface americana</li>
+    <li>1 manga cortada em cubos</li>
+    <li>1 abacaxi em pedaços</li>
+    <li>1 maçã em fatias finas</li>
+    <li>Tomates-cereja cortados ao meio</li>
+    <li>Nozes ou castanhas picadas</li>
+    <li>Molho de iogurte ou mel a gosto</li>
+  </ul>
+  
+  <h3>Modo de Preparo:</h3>
+  <ol>
+    <li>Lave bem as folhas de alface e rasgue em pedaços médios.</li>
+    <li>Adicione a manga, o abacaxi, a maçã e os tomates-cereja.</li>
+    <li>Polvilhe com as nozes ou castanhas para dar crocância.</li>
+    <li>Finalize com o molho de iogurte ou um fio de mel.</li>
+  </ol>
+  
+  <p style="margin-top: 10px; font-weight: bold; color: #128a48;">
+    🌴 Refrescante, colorida e perfeita para dias quentes!
+  </p>
+</div>
+      
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/f4/b2/b0/f4b2b0cd3a88b0bc68d4b9acc27c9483.jpg" alt="Bolo de Chocolate">
+      <h3>Bolo de Chocolate</h3>
+      <p>Bolo fofinho com cobertura cremosa de chocolate, ideal para sobremesas.</p>
+
+ 
+  <h3>Ingredientes:</h3>
+  <ul>
+    <li>3 ovos</li>
+    <li>2 xícaras de farinha de trigo</li>
+    <li>1 e 1/2 xícara de açúcar</li>
+    <li>1 xícara de leite</li>
+    <li>1/2 xícara de óleo</li>
+    <li>1 xícara de chocolate em pó</li>
+    <li>1 colher (sopa) de fermento em pó</li>
+  </ul>
+  
+  <h3>Modo de Preparo:</h3>
+  <ol>
+    <li>Em uma tigela, bata os ovos com o açúcar até formar um creme fofo.</li>
+    <li>Adicione o leite, o óleo e misture bem.</li>
+    <li>Acrescente a farinha e o chocolate em pó peneirados, mexendo até obter uma massa homogênea.</li>
+    <li>Por último, adicione o fermento e misture delicadamente.</li>
+    <li>Despeje a massa em uma forma untada e leve ao forno preaquecido (180°C) por cerca de 40 minutos.</li>
+  </ol>
+  
+  <p style="margin-top: 10px; font-weight: bold; color: #128830;">
+    🍰 Dica: Sirva com uma calda de chocolate quente por cima para deixar ainda mais delicioso!
+  </p>
+</div>
+
+    </div>
+
+   <div class="card">
+     <img src="https://i.pinimg.com/1200x/bb/78/a3/bb78a320a4e0fc59c44e9da9c1023353.jpg" alt="Pizza Artesanal">
+     <h3>Pizza Artesanal</h3>
+     <p>Pizza com massa crocante e recheio saboroso, feita no forno a lenha.</p>
+
+ 
+  <h3>Ingredientes da Massa:</h3>
+  <ul>
+    <li>500 g de farinha de trigo</li>
+    <li>300 ml de água morna</li>
+    <li>10 g de fermento biológico seco</li>
+    <li>2 colheres (sopa) de azeite</li>
+    <li>1 colher (chá) de sal</li>
+    <li>1 colher (chá) de açúcar</li>
+  </ul>
+  
+  <h3>Ingredientes da Cobertura:</h3>
+  <ul>
+    <li>Molho de tomate caseiro</li>
+    <li>Mussarela ralada</li>
+    <li>Tomate em rodelas</li>
+    <li>Manjericão fresco</li>
+    <li>Azeite de oliva</li>
+  </ul>
+  
+  <h3>Modo de Preparo:</h3>
+  <ol>
+    <li>Dissolva o fermento e o açúcar na água morna. Deixe descansar por 10 minutos.</li>
+    <li>Misture a farinha, o sal e o azeite. Adicione a água com fermento e sove até formar uma massa macia.</li>
+    <li>Cubra e deixe descansar por 1 hora, até dobrar de volume.</li>
+    <li>Abra a massa em formato de disco e coloque em uma assadeira untada.</li>
+    <li>Espalhe o molho de tomate, cubra com mussarela e os demais ingredientes.</li>
+    <li>Asse em forno preaquecido a 220°C por 15 a 20 minutos.</li>
+  </ol>
+  
+  <p style="margin-top: 10px; font-weight: bold; color: #129127;">
+    🌿 Dica: finalize com um fio de azeite e folhas de manjericão fresco antes de servir!
+  </p>
+</div>
+
+    </div>
+    
+
+<div style="max-width: 800px; margin: 30px auto; padding: 20px; border: 2px solid #ccc; border-radius: 12px; background: #fffef9; font-family: Arial, sans-serif; box-shadow: 2px 2px 12px rgba(0,0,0,0.15);">
+  <h2 class="color: #b22222; text-align: center;">🍴 Nossa História</h2>
+  
+  <p style="text-align: justify; line-height: 1.6; margin-top: 15px;">
+    Em <strong>2025</strong>, no coração de <strong>Bangu</strong>, nasceu o <em>Restaurante Sabor da Casa</em>, um sonho que começou na cozinha de uma família apaixonada por gastronomia. 
+    Tudo começou quando — João e Raquele— decidiram transformar suas receitas caseiras em uma experiência única para a comunidade local.
+  </p>
+  
+  <p style="text-align: justify; line-height: 1.6;">
+    A ideia surgiu durante os tempos desafiadores da pandemia, quando cozinhar se tornou uma forma de união e esperança. 
+    Com muito esforço, eles juntaram economias, reformaram uma pequena casa antiga na Rua Fonseca e criaram um espaço acolhedor, com mesas de madeira rústica, paredes decoradas com fotos antigas de Bangu e o cheirinho irresistível de <strong>pizza artesanal no forno a lenha</strong>.
+  </p>
+  
+  <p style="text-align: justify; line-height: 1.6;">
+    O diferencial sempre foi a <strong>culinária artesanal</strong>: massas preparadas no dia, molhos frescos, temperos cultivados em um jardim próprio e muito carinho em cada prato. 
+    Rapidamente, o restaurante conquistou não apenas os moradores do bairro, mas também visitantes de outras regiões do Rio de Janeiro, tornando-se um ponto de encontro para famílias e amigos.
+  </p>
+  
+  <p style="text-align: justify; line-height: 1.6; font-weight: bold; color: #ff4500;">
+    Hoje, o <em>Sabor da Casa</em> é sinônimo de tradição, qualidade e inovação gastronômica em Bangu. 
+    Nossa missão é simples: oferecer refeições que não apenas alimentem o corpo, mas também aqueçam o coração.
+  </p>
+</div>
+
+
+  <div class="contato">
+    <footer> <h3>Nosso Endereço</h3>
+    <p>Rua Fonseca, 1234 – Bangu, Rio de Janeiro – RJ, CEP 21840-000</p>
+  </div>
+ </footer>
+   
+
+  </section>
+
+  <footer>
+    <p>© 2025 Receitas da DOCES_RAPUNZEL -curso de programador back-end no senai, com professor Anthony Freitas Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    // Filtro de pesquisa
+    const searchInput = document.getElementById("searchInput");
+    const recipeList = document.getElementById("recipeList");
+    const cards = recipeList.getElementsByClassName("card");
+
+    searchInput.addEventListener("keyup", function() {
+      const filter = searchInput.value.toLowerCase();
+      for (let i = 0; i < cards.length; i++) {
+        const title = cards[i].getElementsByTagName("h3")[0];
+        if (title.innerText.toLowerCase().includes(filter)) {
+          cards[i].style.display = "";
+        } else {
+          cards[i].style.display = "none";
+        }
+      }
+    });
+  </script>
+</body>
+</html>
